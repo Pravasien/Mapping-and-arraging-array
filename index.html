@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Mapping</title>
+</head>
+<body>
+    <p id="Sorting">Array Mapping and Sorting </p>
+    <button onclick="ascending()">Sort Ascending</button>
+    <script>
+        var numbers = [3, 4, 7, 11, 9];
+        var squaredNumbers = numbers.map(function(num) { return num * num; });
+        document.getElementById("Sorting").innerHTML = "Original numbers before squaring: " + numbers + "<br>Numbers after squaring: " + squaredNumbers;
+
+        function ascending() {
+            var ascending = squaredNumbers.slice().sort(function(a, b) { return a - b; });
+            document.getElementById("Sorting").innerHTML = "Numbers after squaring: " + squaredNumbers + "<br>Sorting numbers in Ascending order: " + ascending;
+        }
+    </script>
+</body>
+</html>
